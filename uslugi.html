@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги — РемонтПро</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .service-detail { margin-bottom: 48px; }
+        .service-detail h3 { font-size: 1.5rem; font-weight: 800; margin-bottom: 12px; }
+        .service-detail .price-block { background: #fffbeb; border-left: 4px solid #d97706; padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 20px 0; }
+        .service-detail .price-block .price { font-size: 1.5rem; font-weight: 800; color: #d97706; }
+        .checklist { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .checklist li { display: flex; gap: 10px; font-size: 0.9rem; color: #475569; }
+        .checklist li::before { content: '✓'; color: #d97706; font-weight: 700; flex-shrink: 0; }
+        .divider { border: none; border-top: 2px solid #f1f5f9; margin: 48px 0; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="nav-logo">Ремонт<span>Про</span></a>
+    <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="uslugi.html" class="active">Услуги</a></li>
+        <li><a href="portfolio.html">Портфолио</a></li>
+        <li><a href="kontakty.html">Контакты</a></li>
+    </ul>
+    <a href="kontakty.html" class="nav-cta">Рассчитать стоимость</a>
+</nav>
+
+<section class="hero" style="padding: 48px 24px;">
+    <h1 style="font-size: clamp(1.6rem,4vw,2.4rem);">Услуги</h1>
+    <p>Полный спектр ремонтных работ под ключ</p>
+</section>
+
+<section>
+    <div class="container">
+
+        <div class="service-detail">
+            <div style="font-size:3rem;margin-bottom:12px;">🎨</div>
+            <h3>Косметический ремонт</h3>
+            <p style="color:#64748b;margin-bottom:20px;line-height:1.7;">Идеально для квартир с хорошей планировкой и коммуникациями. Освежаем внешний вид без серьёзного вмешательства.</p>
+            <div class="price-block">
+                <div class="price">от 2 500 ₽/м²</div>
+                <div style="font-size:0.85rem;color:#92400e;margin-top:4px;">Срок: 2–4 недели для стандартной квартиры</div>
+            </div>
+            <ul class="checklist">
+                <li>Поклейка обоев или покраска стен</li>
+                <li>Натяжные или покраска потолков</li>
+                <li>Укладка ламината или линолеума</li>
+                <li>Замена дверей и наличников</li>
+                <li>Обновление плинтусов и откосов</li>
+                <li>Мелкий ремонт сантехники</li>
+            </ul>
+        </div>
+
+        <hr class="divider">
+
+        <div class="service-detail">
+            <div style="font-size:3rem;margin-bottom:12px;">🔨</div>
+            <h3>Капитальный ремонт</h3>
+            <p style="color:#64748b;margin-bottom:20px;line-height:1.7;">Полная замена всего, что требует обновления. Оптимально для вторичного жилья или квартир с черновой отделкой.</p>
+            <div class="price-block">
+                <div class="price">от 5 500 ₽/м²</div>
+                <div style="font-size:0.85rem;color:#92400e;margin-top:4px;">Срок: 1.5–3 месяца для стандартной квартиры</div>
+            </div>
+            <ul class="checklist">
+                <li>Демонтаж старых покрытий и коммуникаций</li>
+                <li>Замена электропроводки и розеток</li>
+                <li>Замена труб водоснабжения и канализации</li>
+                <li>Стяжка пола и выравнивание стен</li>
+                <li>Установка новой сантехники</li>
+                <li>Чистовая отделка по всем поверхностям</li>
+                <li>Установка дверей и окон</li>
+            </ul>
+        </div>
+
+        <hr class="divider">
+
+        <div class="service-detail">
+            <div style="font-size:3rem;margin-bottom:12px;">✨</div>
+            <h3>Дизайнерский ремонт</h3>
+            <p style="color:#64748b;margin-bottom:20px;line-height:1.7;">Авторский интерьер с индивидуальным дизайн-проектом. Премиальные материалы, нестандартные решения, результат как на фото.</p>
+            <div class="price-block">
+                <div class="price">от 9 000 ₽/м²</div>
+                <div style="font-size:0.85rem;color:#92400e;margin-top:4px;">Срок: 2–4 месяца + дизайн-проект 2–3 недели</div>
+            </div>
+            <ul class="checklist">
+                <li>Разработка дизайн-проекта с 3D-визуализацией</li>
+                <li>Все работы капитального ремонта</li>
+                <li>Нестандартные отделочные материалы</li>
+                <li>Декоративная штукатурка, фотообои, камень</li>
+                <li>Умный дом — по желанию</li>
+                <li>Авторский надзор дизайнера на всех этапах</li>
+                <li>Меблировка и декор — по желанию</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="form-section">
+    <div class="container">
+        <h2 class="section-title">Рассчитать стоимость</h2>
+        <p class="section-sub">Бесплатный выезд замерщика — в течение суток</p>
+        <div class="form-card">
+            <form id="orderForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label>Тип ремонта</label>
+                    <select name="type" required>
+                        <option value="">— Выберите —</option>
+                        <option>Косметический</option>
+                        <option>Капитальный</option>
+                        <option>Дизайнерский</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Имя</label>
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+                </div>
+                <button type="submit" class="btn-submit">Получить расчёт бесплатно</button>
+            </form>
+            <div class="success-msg" id="successMsg">
+                <div class="icon">✅</div>
+                <h3>Заявка принята!</h3>
+                <p>Перезвоним в течение 30 минут.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>Демо-пример · Сайт сделан в <a href="https://sitebystro.ru" target="_blank">СайтБыстро</a></footer>
+<script>
+function submitForm(e) {
+    e.preventDefault();
+    e.target.style.display = 'none';
+    document.getElementById('successMsg').style.display = 'block';
+}
+</script>
+</body>
+</html>
