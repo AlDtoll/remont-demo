@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — РемонтПро</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="nav-logo">Ремонт<span>Про</span></a>
+    <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="uslugi.html">Услуги</a></li>
+        <li><a href="portfolio.html" class="active">Портфолио</a></li>
+        <li><a href="kontakty.html">Контакты</a></li>
+    </ul>
+    <a href="kontakty.html" class="nav-cta">Рассчитать стоимость</a>
+</nav>
+
+<section class="hero" style="padding: 48px 24px;">
+    <h1 style="font-size: clamp(1.6rem,4vw,2.4rem);">Наши работы</h1>
+    <p>800+ завершённых проектов в Новосибирске</p>
+</section>
+
+<section>
+    <div class="container">
+        <div class="portfolio-filter">
+            <button class="filter-btn active" onclick="filter('all', this)">Все работы</button>
+            <button class="filter-btn" onclick="filter('cosmetic', this)">Косметический</button>
+            <button class="filter-btn" onclick="filter('capital', this)">Капитальный</button>
+            <button class="filter-btn" onclick="filter('designer', this)">Дизайнерский</button>
+        </div>
+
+        <div class="portfolio-grid" id="grid">
+            <div class="portfolio-card" data-type="designer">
+                <div class="portfolio-thumb" style="background:linear-gradient(135deg,#f3e8ff,#e9d5ff);">
+                    ✨
+                    <span class="portfolio-badge">Дизайнерский</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>3-комнатная квартира, 78 м²</h3>
+                    <p>Скандинавский стиль · 3.5 месяца · 850 000 ₽</p>
+                </div>
+            </div>
+            <div class="portfolio-card" data-type="capital">
+                <div class="portfolio-thumb" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe);">
+                    🔨
+                    <span class="portfolio-badge">Капитальный</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Двухкомнатная квартира, 54 м²</h3>
+                    <p>Вторичное жильё · 2 месяца · 380 000 ₽</p>
+                </div>
+            </div>
+            <div class="portfolio-card" data-type="cosmetic">
+                <div class="portfolio-thumb" style="background:linear-gradient(135deg,#fef3c7,#fde68a);">
+                    🎨
+                    <span class="portfolio-badge">Косметический</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Однокомнатная квартира, 36 м²</h3>
+                    <p>Студия · 2 недели · 90 000 ₽</p>
+                </div>
+            </div>
+            <div class="portfolio-card" data-type="designer">
+                <div class="portfolio-thumb" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8);">
+                    ✨
+                    <span class="portfolio-badge">Дизайнерский</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Студия в новостройке, 42 м²</h3>
+                    <p>Минимализм · 2.5 месяца · 480 000 ₽</p>
+                </div>
+            </div>
+            <div class="portfolio-card" data-type="capital">
+                <div class="portfolio-thumb" style="background:linear-gradient(135deg,#d1fae5,#a7f3d0);">
+                    🔨
+                    <span class="portfolio-badge">Капитальный</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Трёхкомнатная квартира, 82 м²</h3>
+                    <p>Семейная квартира · 3 месяца · 580 000 ₽</p>
+                </div>
+            </div>
+            <div class="portfolio-card" data-type="cosmetic">
+                <div class="portfolio-thumb" style="background:linear-gradient(135deg,#fee2e2,#fecaca);">
+                    🎨
+                    <span class="portfolio-badge">Косметический</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Двухкомнатная квартира, 48 м²</h3>
+                    <p>Под сдачу в аренду · 3 недели · 135 000 ₽</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>Демо-пример · Сайт сделан в <a href="https://sitebystro.ru" target="_blank">СайтБыстро</a></footer>
+
+<script>
+function filter(type, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.portfolio-card').forEach(card => {
+        card.style.display = (type === 'all' || card.dataset.type === type) ? 'block' : 'none';
+    });
+}
+</script>
+</body>
+</html>
